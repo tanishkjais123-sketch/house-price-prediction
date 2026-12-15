@@ -1,4 +1,4 @@
-
+import sklearn
 import streamlit as st
 import joblib
 import pandas as pd
@@ -19,6 +19,7 @@ st.set_page_config(
 # =====================================
 
 BASE_DIR = Path(__file__).resolve().parent
+st.write("Scikit-learn Version:", sklearn.__version__)
 
 model = joblib.load(
     BASE_DIR / "models" / "house_price_pipeline_15.pkl"
